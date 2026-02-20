@@ -25,7 +25,7 @@ def pred_fn(img):
 example_list = [["examples/" + example] for example in os.listdir("examples")]
 
 
-title = "Foodvision Mini"
+title = "Foodvision Big"
 description = "An EfficentnetB2 feature extractor model trained on 101 classes of food from the Food101 dataset"
 article = "A bigger version of Foodvision Mini"
 
