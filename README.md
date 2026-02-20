@@ -1,6 +1,6 @@
 ---
-title: PracticeProject FoodvisionBig
-emoji: 🔥
+title: Foodvision Big
+emoji: 🍽️
 colorFrom: purple
 colorTo: gray
 sdk: gradio
@@ -11,4 +11,4 @@ license: mit
 short_description: Bigger version of Foodvision Mini
 ---
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+Check out the configuration reference at <https://huggingface.co/docs/hub/spaces-config-reference>
