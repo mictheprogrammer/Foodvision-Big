@@ -14,7 +14,7 @@ model.load_state_dict(
     )
 )
 
-with open("src/class_names.txt", "r") as f:
+with open("src/classnames.txt", "r") as f:
     class_names = [line.strip() for line in f.readlines()]
 
 
